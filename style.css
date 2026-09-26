@@ -53,14 +53,14 @@ a:hover, summary:hover {
 	background-attachment: scroll, fixed;
 }
 
-.bee details {
+.bee li {
+    list-style-image: url("art/tinylight.gif");
+}
+
+.beers {
 	display: inline-block;
 	max-width: 300px;
 	margin: 36px;
-}
-
-.bee li {
-    list-style-image: url("art/tinylight.gif");
 }
 
 body {
