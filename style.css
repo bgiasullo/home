@@ -22,10 +22,6 @@ a:hover, summary:hover {
 	margin: 22px auto;
 }
 
-.abo, .pho {
-	background-image: url("art/bgdkblue.png");
-}
-
 .abo, .bee, .hom, .jou, .kit, .lib, .lin {
 	padding: 5% 14%;
 }
@@ -101,7 +97,7 @@ details {
     list-style-image: url("art/tinblst.gif");
 }
 
-.gam, .lib, .lin, .woo {
+.gam, .lib, .lin {
 	background-image: url("art/bgsoftleaves.png");
 }
 
@@ -259,6 +255,11 @@ ol {
 	text-align: left;
 }
 
+.pho {
+	background-image: url("art/bgtextu.png");
+	background-attachment: fixed;
+}
+
 .pix {
     flex-shrink: 0;
     padding: 4px;
@@ -266,10 +267,6 @@ ol {
 
 .plainbox {
 	max-width: 440px;
-}
-
-.poe {
-	background-image: url("ext/rummage01.png");
 }
 
 summary {
@@ -280,4 +277,9 @@ summary {
 ul {
     text-align: left;
     list-style-image: url("art/tinyshrm.gif");
+}
+
+.woo {
+	background-image: url("ext/rummage01.png");
+	padding: 22px 100px;
 }
