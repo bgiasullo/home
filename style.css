@@ -19,7 +19,7 @@ a:hover, summary:hover {
 	border-radius: 4px;
 	outline: 2px dotted #FADA77;
 	outline-offset: -10px;
-	margin: 22px auto;
+	margin: 20px auto;
 }
 
 .abo, .bee, .hom, .jou, .kit, .lib, .lin {
@@ -56,7 +56,7 @@ a:hover, summary:hover {
 .beers {
 	display: inline-block;
 	max-width: 300px;
-	margin: 36px;
+	margin: 12px;
 }
 
 body {
