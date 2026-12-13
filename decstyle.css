@@ -1,0 +1,54 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin-top: 22px;
+}
+
+.border {
+	border: 2px solid blue;
+	margin-top: 8px;
+}
+
+.fixed {
+	position: fixed;
+}
+
+.height {
+	height: 68vh;
+	overflow: auto;
+}
+
+.hidden {
+	display: none;
+}
+
+.hidden:target {
+	display: block;
+}
+
+img {
+	max-height: 44vh;
+	margin: 22px;
+}
+
+.padding {
+	padding: 24px;
+}
+
+.relative {
+	position: relative;
+}
+
+.rightpad {
+	padding-right: 60px;
+}
+
+.fixed {
+	position: fixed;
+}
+
+.wrapper {
+	margin: 0 20%;
+}
