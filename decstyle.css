@@ -2,22 +2,35 @@
 	box-sizing: border-box;
 }
 
-body {
-	margin-top: 22px;
+a {
+    color: #55010D;
+	text-decoration: underline dotted 1px;
+}
+
+a:hover {
+	color: #98021B;
+	text-decoration: none;
+}
+
+.background{
+	background-color: #D6B4AA;
+}
+
+.backgroundimage {
+	background-image: url("art/topimage.png");
 }
 
 .border {
-	border: 2px solid blue;
-	margin-top: 8px;
-}
-
-.fixed {
-	position: fixed;
+	border: 1px solid black;
 }
 
 .height {
 	height: 68vh;
 	overflow: auto;
+}
+
+.heightshort {
+	height: 100px;
 }
 
 .hidden {
@@ -33,22 +46,15 @@ img {
 	margin: 22px;
 }
 
+.marginright {
+	margin-right: 60px;
+}
+
 .padding {
 	padding: 24px;
 }
 
-.relative {
-	position: relative;
-}
-
-.rightpad {
-	padding-right: 60px;
-}
-
-.fixed {
-	position: fixed;
-}
-
 .wrapper {
-	margin: 0 20%;
+	max-width: 800px;
+	margin: auto;
 }
