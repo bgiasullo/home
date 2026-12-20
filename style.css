@@ -12,7 +12,7 @@ a:hover {
 	text-decoration: none;
 }
 
-#art img, #photos img, #woods img {
+#art img, #montreal img, #photos img, #woods img {
 	max-height: 40vh;
 	max-width: 100%;
 	margin: 14px;
@@ -34,10 +34,12 @@ a:hover {
 
 body {
 	background-color: DarkSlateGray;
-	background-image: url("art/bgtextu.png");
+	background-image: url("ext/artwork05.gif"), url("art/bgtextu.png");
 	font-family: "Lucida Console", "Courier New", monospace;
 	color: #250F0B;
 	font-size: 13px;
+	background-position: 162px 388px, left top;
+	background-repeat: no-repeat, repeat;
 }
 
 .flex {
@@ -77,6 +79,11 @@ iframe {
 	height: 220px;
 }
 
+.imgfloat {
+	float: left;
+	margin: 12px;
+}
+
 .littlediv {
 	border: 1px solid LightSteelBlue;
 	width: 96%;
@@ -90,17 +97,11 @@ iframe {
 }
 
 .position {
-	position: fixed;
 	top: 126px;
 	background-image: url("ext/artwork06.gif");
 	height:26px;
 	width: 800px;
-}
-
-.position2 {
-	position: fixed;
-	bottom: 80px;
-	left: 164px;
+	position: relative;
 }
 
 .width {
