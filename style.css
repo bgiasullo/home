@@ -34,7 +34,10 @@ a:hover {
 
 body {
 	background-color: DarkSlateGray;
-	background-image: url("art/bgtextu.png")
+	background-image: url("art/bgtextu.png");
+	font-family: "Lucida Console", "Courier New", monospace;
+	color: #250F0B;
+	font-size: 13px;
 }
 
 .flex {
@@ -66,6 +69,20 @@ hr {
 	border-bottom: 1px dotted SlateBlue;
 	box-shadow: 1px 1px 4px RosyBrown;
 	margin: 28px auto;
+}
+
+iframe {
+	border: 1px solid SlateBlue;
+	width: 96%;
+	height: 220px;
+}
+
+.littlediv {
+	border: 1px solid LightSteelBlue;
+	width: 96%;
+	height: 220px;
+	overflow: auto;
+	padding: 8px;
 }
 
 .padding {
