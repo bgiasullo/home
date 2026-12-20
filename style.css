@@ -23,7 +23,7 @@ a:hover {
 .border {
 	border: 1px dotted Maroon;
 	border-radius: 4px;
-	box-shadow: 1px 1px 18px AliceBlue;
+	box-shadow: 1px 1px 22px AliceBlue;
 }
 
 body {
@@ -31,13 +31,10 @@ body {
 	background-image: url("art/bgtextu.png")
 }
 
-.center {
-	text-align: center;
-}
-
 .flex {
 	display: flex;
-	gap: 8px
+	justify-content: space-between;
+	align-items: stretch;
 }
 
 .height {
@@ -58,28 +55,26 @@ body {
 	display: block;
 }
 
-img {
-	max-height: 44vh;
-}
-
-.marginauto {
-	margin: auto;
-}
-
-.marginright {
-	margin-right: 60px;
-}
-
 .padding {
 	padding: 24px;
 }
 
-.paddingsmall {
-	padding: 8px;
+.position {
+	position: fixed;
+	top: 126px;
+	background-image: url("ext/artwork06.gif");
+	height:26px;
+	width: 800px;
+}
+
+.position2 {
+	position: fixed;
+	bottom: 80px;
+	left: 164px;
 }
 
 .width {
-	min-width: 652px;
+	width: 650px;
 }
 
 .widthlong {
@@ -87,7 +82,7 @@ img {
 }
 
 .widthmin {
-	min-width: 140px;
+	width: 140px;
 }
 
 .wrapper {
