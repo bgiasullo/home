@@ -1,285 +1,96 @@
 * {
-    box-sizing: border-box;
+	box-sizing: border-box;
 }
 
-a, summary {
-    color: #FFBBAD;
+a {
+    color: MidnightBlue;
 	text-decoration: underline dotted 1px;
 }
 
-a:hover, summary:hover {
-	color: #FFE399;
+a:hover {
+	color: MediumSlateBlue;
 	text-decoration: none;
 }
 
-.abinner {
-	padding: 18px;
-	background-color: #2B1D1D;
-	border: 2px dotted #FADA77;
+.background{
+	background-color: Linen;
+}
+
+.backgroundimage {
+	background-image: url("art/bookshelflong.png");
+}
+
+.border {
+	border: 1px dotted Maroon;
 	border-radius: 4px;
-	outline: 2px dotted #FADA77;
-	outline-offset: -10px;
-	margin: 20px auto;
-}
-
-.abo, .bee, .hom, .jou, .kit, .lib, .lin {
-	padding: 5% 14%;
-}
-
-.art, .mtl {
-	background-image: url("ext/backarc01.png");
-}
-
-.art, .pho, .woo {
-	padding: 44px;
-}
-
-.artimg img, .mtl img, .pho img, .woods img {
-	background-color: #1B2B37;
-    border: 6px ridge #35302B;
-    max-width: 228px;
-    margin: 18px;
-	padding: 4px;
-}
-
-.bee {
-    background-image: url("art/bgbubye.gif"), url("art/bgtextu.png");
-    background-repeat: repeat-y, repeat;
-    background-position: top right, top left;
-	background-attachment: scroll, fixed;
-}
-
-.bee li {
-    list-style-image: url("art/tinylight.gif");
-}
-
-.beers {
-	display: inline-block;
-	max-width: 300px;
-	margin: 12px;
+	box-shadow: 1px 1px 12px MistyRose;
 }
 
 body {
-    text-align: center;
-	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;    
-	font-size: 16px;
-    color: #F5F4F1;
-    background-color: #1B2B37;
+	background-color: DarkSlateGray;
+	background-image: url("art/bgdkbirds.jpg")
 }
 
-details {
-    padding: 4px 0;
-}
-
-.flexreg {
-    display: flex;
-    gap: 2px;
-    align-items: center;
-    margin: 12px auto;
-    justify-content: center;
-}
-
-.flexwrap {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-.gam {
-	padding: 32px 68px;
-}
-
-.gam summary {
+.center {
 	text-align: center;
 }
 
-.gam li {
-    list-style-image: url("art/tinblst.gif");
+.flex {
+	display: flex;
+	gap: 8px
 }
 
-.gam, .lib, .lin {
-	background-image: url("art/bgsoftleaves.png");
+.height {
+	height: 68vh;
+	overflow: auto;
 }
 
-h1 {
-    background-image: url("art/bgdkblue.png");
-    border: 1px solid #FADA77;
-    color: #FADA77;
-    margin: 14px auto;
-	max-width: fit-content;
-	padding: 2px 24px;
-	font-size: 20px;
-	border-radius: 3px;
-} 
-
-h2 {
-	color: #FFDD8B;
+.heightshort {
+	height: 128px;
+	margin: auto;
 }
 
-h3 {
-	color: #C1CAFF;
-	font-size: 20px;
-}
-
-.hide {
+.hidden {
 	display: none;
 }
 
-.hide:target {
+.hidden:target {
 	display: block;
-}
-
-.hom {
-	background-color: #554841;
-	background-image: url("art/bggreenfe.png");
-}
-
-hr {
-    border: 0;
-    margin: 36px auto;
-}
-
-iframe {
-    border: 1px dotted #FADA77;
-    width: 500px;
-    height: 280px; 
 }
 
 img {
-    max-width: 100%;
-    vertical-align: middle;
+	max-height: 44vh;
 }
 
-.jou {
-	text-align: left;
-	background-attachment: fixed;
-	background-image: url("art/bgpaint.png");
+.marginauto {
+	margin: auto;
 }
 
-.kit {
-	background-image: url("ext/rummage02.jpg");
-	background-attachment: fixed;
+.marginright {
+	margin-right: 60px;
 }
 
-.kit .abinner {
-	background-color: #132723;
-	border: 2px dotted #FF530F;
-	outline: 2px dotted #FF530F;
+.padding {
+	padding: 24px;
 }
 
-.kit details {
-	text-align: center;
-	display: inline-block;
-	margin: 6px;
+.paddingsmall {
+	padding: 8px;
 }
 
-.kit .flexwrap, .lib .flexwrap {
-	gap: 28px;	
+.width {
+	min-width: 652px;
 }
 
-.kit ul {
-    list-style-image: url("art/tinierpumpkin.png");
+.widthlong {
+	width: 800px;
 }
 
-li {
-	margin-top: 8px;
+.widthmin {
+	min-width: 140px;
 }
 
-.lib {
-	background-image: url("art/bggreen.png");
-	background-attachment: fixed;
-}
-
-.lib li {
-    list-style-image: url("art/tinyshrm.gif");
-}
-
-.libinner {
-	border: 22px solid transparent;
-	border-image: url("art/bordergold.png") 22 round;
-	background-color: #151D13;
-	background-clip: padding-box;
-	padding: 22px;
-	margin: 32px auto;
-}
-
-.lis {
-	background-image: url("art/bgbirds.jpg");
-	background-attachment: fixed;
-	padding: 32px;
-}
-
-.lis .flexwrap {
-	gap: 32px;
-}
-
-.lis li {
-    list-style-image: url("art/tinybu.gif");
-}
-
-.listbox {
-    width: 310px;
-    height: 240px;
-    overflow-x: hidden;
-    border: 3px dotted #389CD6;
-    overflow-y: auto;
-    padding: 4px;
-	background-color: #4B402A;
-	background-image: url("art/bgdkbirds.jpg");
-	background-attachment: fixed;
-}
-
-.mtl {
-	padding: 32px;
-}
-
-.mtl img {
-	max-width: 70%;
-	margin: 60px auto;
-}
-
-.nav {
-    padding: 44px 2px;
-	height: 100vh;
-	margin: 0;
-	background-color: #1B2B37;
-}
-
-.nav a {
-    font-size: 18px;
-	display: block;
-}
-
-ol {
-    list-style-image: none;
-	text-align: left;
-}
-
-.pho {
-	background-image: url("art/bgtextu.png");
-	background-attachment: fixed;
-}
-
-.pix {
-    flex-shrink: 0;
-    padding: 4px;
-}
-
-.plainbox {
-	max-width: 440px;
-}
-
-summary {
-    cursor: pointer;
-    list-style: none;
-}
-
-ul {
-    text-align: left;
-    list-style-image: url("art/tinyshrm.gif");
-}
-
-.woo {
-	background-image: url("ext/rummage01.png");
-	padding: 22px 100px;
+.wrapper {
+	max-width: 800px;
+	margin: auto;
 }

@@ -3,25 +3,41 @@
 }
 
 a {
-    color: #55010D;
+    color: MidnightBlue;
 	text-decoration: underline dotted 1px;
 }
 
 a:hover {
-	color: #98021B;
+	color: MediumSlateBlue;
 	text-decoration: none;
 }
 
 .background{
-	background-color: #D6B4AA;
+	background-color: Linen;
 }
 
 .backgroundimage {
-	background-image: url("art/topimage.png");
+	background-image: url("art/bookshelflong.png");
 }
 
 .border {
-	border: 1px solid black;
+	border: 1px dotted Maroon;
+	border-radius: 4px;
+	box-shadow: 1px 1px 12px MistyRose;
+}
+
+body {
+	background-color: DarkSlateGray;
+	background-image: url("art/bgdkbirds.jpg")
+}
+
+.center {
+	text-align: center;
+}
+
+.flex {
+	display: flex;
+	gap: 8px
 }
 
 .height {
@@ -30,7 +46,8 @@ a:hover {
 }
 
 .heightshort {
-	height: 100px;
+	height: 128px;
+	margin: auto;
 }
 
 .hidden {
@@ -43,7 +60,10 @@ a:hover {
 
 img {
 	max-height: 44vh;
-	margin: 22px;
+}
+
+.marginauto {
+	margin: auto;
 }
 
 .marginright {
@@ -52,6 +72,22 @@ img {
 
 .padding {
 	padding: 24px;
+}
+
+.paddingsmall {
+	padding: 8px;
+}
+
+.width {
+	min-width: 652px;
+}
+
+.widthlong {
+	width: 800px;
+}
+
+.widthmin {
+	min-width: 140px;
 }
 
 .wrapper {
