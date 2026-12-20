@@ -12,6 +12,12 @@ a:hover {
 	text-decoration: none;
 }
 
+#art img, #photos img, #woods img {
+	max-height: 40vh;
+	max-width: 100%;
+	margin: 14px;
+}
+
 .background{
 	background-color: Linen;
 }
@@ -53,6 +59,13 @@ body {
 
 .hidden:target {
 	display: block;
+}
+
+hr {
+	border-top: 0;
+	border-bottom: 1px dotted SlateBlue;
+	box-shadow: 1px 1px 4px RosyBrown;
+	margin: 28px auto;
 }
 
 .padding {
