@@ -26,12 +26,6 @@ a:hover {
 	background-image: url("art/bookshelflong.png");
 }
 
-.border {
-	border: 1px dotted Maroon;
-	border-radius: 4px;
-	box-shadow: 1px 1px 22px AliceBlue;
-}
-
 body {
 	background-color: DarkSlateGray;
 	background-image: url("ext/artwork05.gif"), url("art/bgtextu.png");
@@ -42,10 +36,24 @@ body {
 	background-repeat: no-repeat, repeat;
 }
 
+.border {
+	border: 1px dotted Maroon;
+	border-radius: 4px;
+	box-shadow: 1px 1px 22px AliceBlue;
+}
+
+.border2 {
+	border: 6px solid transparent;
+	border-image: url("art/bordersmall.png") 6 round;
+}
+
 .flex {
 	display: flex;
-	justify-content: space-between;
-	align-items: stretch;
+	gap: 8px;
+}
+
+.flexstart {
+	flex-wrap: wrap;
 }
 
 .height {
@@ -94,6 +102,10 @@ iframe {
 
 .padding {
 	padding: 24px;
+}
+
+.paddingsmall {
+	padding: 8px;
 }
 
 .position {
